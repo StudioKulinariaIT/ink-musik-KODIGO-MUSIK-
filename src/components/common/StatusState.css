@@ -1,0 +1,46 @@
+.status-state {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: var(--space-6);
+  background-color: var(--color-surface-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-control);
+}
+
+.status-state-error {
+  border-color: var(--color-error);
+}
+
+.status-state-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.12em;
+  color: var(--color-outline);
+}
+
+.status-state-error .status-state-code {
+  color: var(--color-error);
+}
+
+.status-state-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 400;
+  color: var(--color-on-surface);
+}
+
+.status-state-message {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-on-surface-variant);
+  max-width: 600px;
+}
+
+.status-state-btn {
+  margin-top: var(--space-2);
+  height: 36px;
+}

@@ -1,0 +1,29 @@
+.cover-artwork {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius-art);
+  border: 1px solid var(--color-outline-variant);
+  background-color: var(--color-primary-container);
+  flex-shrink: 0;
+}
+
+.cover-artwork-svg,
+.cover-artwork-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cover-artwork-img {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.cover-artwork-img.is-loaded {
+  opacity: 1;
+}
